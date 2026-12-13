@@ -16,3 +16,6 @@ https://mrthamitha.github.io/thamitha-portfolio/
 
 ## Run Locally
 Download or clone this repository, then open `index.html` in a browser.
+
+## Deployment
+This portfolio is hosted with GitHub Pages from the `main` branch.
