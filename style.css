@@ -176,3 +176,31 @@ section:hover {
     font-size: 12px;
     font-weight: bold;
 }
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+.project-links a {
+    display: inline-block;
+    padding: 9px 13px;
+    border: 1px solid #315d42;
+    border-radius: 6px;
+    color: #315d42;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-links a:first-child {
+    background-color: #315d42;
+    color: white;
+}
+
+.project-links a:hover {
+    background-color: #b9f278;
+    border-color: #b9f278;
+    color: #20352c;
+}
