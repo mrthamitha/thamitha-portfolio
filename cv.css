@@ -1,0 +1,100 @@
+/*page spacing and colors*/
+* {
+    box-sizing:border-box;
+}
+
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #f4f6fb;
+    color: #1d2942;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+
+}
+
+/*header and content sections-iin card style */
+
+header,
+main section,
+footer {
+    margin: 18px 0;
+    padding: 22px;
+    border: 1px solid #dce2ee;
+    background-color: white;
+}
+
+/*main headings and section headings*/
+
+h1 {
+    margin-bottom: 4px;
+    color: #343c9e;
+}
+
+h2 {
+    color: #343c9e;
+
+}
+
+/*to ease for read education table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+caption {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid #dce2ee;
+}
+
+/* adjust the spacing for mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header,
+    main section,
+    footer {
+        padding: 16px;
+    }
+}
+
+/*badge poistioning area*/
+header {
+    position: relative;
+
+}
+
+/* placing badge in to right side of the header*/
+
+.cv-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background-color: #e5e8ff;
+    color: #343c9e;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/*mobile screen badge adjust*/
+
+@media (max-width: 600px) {
+    .cv-badge {
+        position: static;
+        display: inline-block;
+        margin-top: 8px;
+    }
+}
