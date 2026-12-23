@@ -204,3 +204,22 @@ section:hover {
     border-color: #b9f278;
     color: #20352c;
 }
+
+.project-image-wrap {
+    margin: 16px 0;
+
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #dce6dc;
+    border-radius: 8px;
+}
+
+.project-image-wrap figcaption {
+    margin-top: 6px;
+    color: #718078;
+    font-size: 12px;
+}
