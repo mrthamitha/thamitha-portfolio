@@ -1,4 +1,3 @@
-<img width="1351" height="608" alt="screenshot" src="https://github.com/user-attachments/assets/4337d28c-7b18-4fd4-aa04-244aac180f49" /># Thamitha Wijayasiri — Portfolio
 My personal portfolio website. I'm a Software Engineering student at CINEC Campus, working toward a career in DevOps.
 
 ## Live Website
