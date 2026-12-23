@@ -4,11 +4,6 @@ My personal portfolio website. I'm a Software Engineering student at CINEC Campu
 ## Live Website
 https://mrthamitha.github.io/thamitha-portfolio/
 
-## Screenshot
-
-![Portfolio website screenshot](<img width="1351" height="608" alt="screenshot" src="https://github.com/user-attachments/assets/11a4ce87-db3d-4cfb-b9d6-d44ca4b9f25a" />
-)
-
 ## Built With
 - HTML
 - CSS
