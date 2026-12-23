@@ -1,3 +1,4 @@
+# Thamitha Wijayasiri — Portfolio
 My personal portfolio website. I'm a Software Engineering student at CINEC Campus, working toward a career in DevOps.
 
 ## Live Website
